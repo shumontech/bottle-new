@@ -1,0 +1,26 @@
+.cards{
+    border: 2px solid teal;
+    padding: 10px;
+    margin: 20px;
+
+}
+.image-card{
+  width: 250px;       /* consistent width */
+  height: 320px;      /* maintains a good aspect ratio */
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+
+
+}
+.btn{background: linear-gradient(135deg, #4f46e5, #9333ea); /* purple-blue gradient */
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(147, 51, 234, 0.3);
+  transition: all 0.3s ease;}
